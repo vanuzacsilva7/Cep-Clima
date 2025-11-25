@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro + Clima</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <h1>Cadastro do Cliente</h1>
+
+    <form id="formCliente">
+
+        <label>Nome Completo</label>
+        <input type="text" id="nome" required>
+
+        <label>E-mail</label>
+        <input type="email" id="email" required>
+
+        <label>Telefone</label>
+        <input type="tel" id="telefone" required>
+
+        <label>CEP</label>
+        <input type="text" id="cep" maxlength="8" required>
+
+        <label>Logradouro</label>
+        <input type="text" id="logradouro" required>
+
+        <label>Bairro</label>
+        <input type="text" id="bairro" required>
+
+        <label>Cidade</label>
+        <input type="text" id="cidade" required>
+
+        <label>Estado</label>
+        <input type="text" id="estado" required>
+
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <div id="clima" class="card">Clima aparecerá aqui...</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
